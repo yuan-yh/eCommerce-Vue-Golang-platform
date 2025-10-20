@@ -5,7 +5,7 @@
       <el-col :span="12" :xs="24">
         <el-form class="login_form" ref="userFormRef" :model="loginForm" :rules="rules">
           <h1>Hello</h1>
-          <h2>欢迎来到硅谷甄选</h2>
+          <h2>Welcome to eCommerce Management System</h2>
           <el-form-item prop="username">
             <el-input :prefix-icon="User" v-model="loginForm.username" />
           </el-form-item>
@@ -25,7 +25,7 @@
               size="default"
               @click="login"
             >
-              登录
+              Login
             </el-button>
           </el-form-item>
         </el-form>
@@ -73,7 +73,7 @@ const validatorUsername = (rule: any, value: any, callback: any) => {
   if (value.length >= 5) {
     callback()
   } else {
-    callback(new Error('账号长度至少 5 位'))
+    callback(new Error('Account Length < 5 Letters'))
   }
 }
 const validatorPassword = (rule: any, value: any, callback: any) => {
@@ -84,7 +84,7 @@ const validatorPassword = (rule: any, value: any, callback: any) => {
   if (value.length >= 6) {
     callback()
   } else {
-    callback(new Error('密码长度至少 6 位'))
+    callback(new Error('Password Length < 6 Letters'))
   }
 }
 
@@ -97,12 +97,12 @@ const rules = reactive<FormRules<LoginForm>>({
   // message：错误的提示信息
   // trigger：触发校验表单的是时机，change：文本发生变化时，blur：输入框失去焦点时
   username: [
-    { required: true, message: '用户名必填' },
+    { required: true, message: 'Required' },
     // { min: 5, max: 10, message: '用户名长度需要在 5 到 10 之间', trigger: 'change' },
     { trigger: 'change', validator: validatorUsername },
   ],
   password: [
-    { required: true, message: '密码必填' },
+    { required: true, message: 'Required' },
     // { min: 5, max: 15, message: '密码长度需要在 5 到 15 之间', trigger: 'change' },
     { trigger: 'change', validator: validatorPassword },
   ],
@@ -129,8 +129,8 @@ const login = async () => {
     // 登录成功提示信息
     ElNotification({
       type: 'success',
-      message: '欢迎回来',
-      title: `Hi, ${getTime()}好`,
+      message: 'Welcome Back',
+      title: `Good ${getTime()}!`,
     })
     // 登录成功加载效果也关闭
     loading.value = false

@@ -4,8 +4,8 @@
       <div class="box">
         <img :src="userStore.avatar" alt="" class="avatar" />
         <div class="bottom">
-          <h3 class="title">{{ time }}好{{ userStore.username }}</h3>
-          <p class="subtitle">硅谷甄选运营平台</p>
+          <h3 class="title">Good {{getTime()}}, {{ userStore.username }}</h3>
+          <p class="subtitle">eCommerce System</p>
         </div>
       </div>
     </el-card>
@@ -14,6 +14,7 @@
     </div>
   </div>
 </template>
+
 <script lang="ts" setup name="Home">
 import { getTime } from '@/utils/time'
 // 引入用户相关仓库，获取当前登录用户的头像、昵称
