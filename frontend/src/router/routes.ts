@@ -6,7 +6,7 @@ export const constantRoute = [
     component: () => import('@/views/login/index.vue'),
     name: 'login', // 命名路由
     meta: {
-      title: '登录', // 菜单标题
+      title: 'Login', // 菜单标题
       hidden: true, // 代表路由标题在菜单中是否隐藏 true：隐藏 false：不隐藏
       icon: 'Promotion', // 菜单文字左侧的图标，支持 element-plus 全部图标
     },
@@ -25,7 +25,7 @@ export const constantRoute = [
         path: '/home',
         component: () => import('@/views/home/index.vue'),
         meta: {
-          title: '首页',
+          title: 'Home',
           hidden: false,
           icon: 'HomeFilled',
         },
@@ -47,7 +47,7 @@ export const constantRoute = [
     component: () => import('@/views/screen/index.vue'),
     name: 'Screen',
     meta: {
-      title: '数据大屏',
+      title: 'Data Viz',
       hidden: false,
       icon: 'DataAnalysis',
     },
@@ -61,7 +61,7 @@ export const asyncRoute = [
     component: () => import('@/layout/index.vue'),
     name: 'Acl',
     meta: {
-      title: '权限管理',
+      title: 'Permission Mgr',
       hidden: false,
       icon: 'Lock',
     },
@@ -72,7 +72,7 @@ export const asyncRoute = [
         component: () => import('@/views/acl/user/index.vue'),
         name: 'User',
         meta: {
-          title: '用户管理',
+          title: 'User Mgr',
           hidden: false,
           icon: 'User',
         },
@@ -82,7 +82,7 @@ export const asyncRoute = [
         component: () => import('@/views/acl/role/index.vue'),
         name: 'Role',
         meta: {
-          title: '角色管理',
+          title: 'Role Mgr',
           hidden: false,
           icon: 'UserFilled',
         },
@@ -92,7 +92,7 @@ export const asyncRoute = [
         component: () => import('@/views/acl/permission/index.vue'),
         name: 'Permission',
         meta: {
-          title: '菜单管理',
+          title: 'Menu Mgr',
           hidden: false,
           icon: 'Monitor',
         },
@@ -104,7 +104,7 @@ export const asyncRoute = [
     component: () => import('@/layout/index.vue'),
     name: 'Product',
     meta: {
-      title: '商品管理',
+      title: 'Product Mgr',
       icon: 'Goods',
       hidden: false,
     },
@@ -115,7 +115,7 @@ export const asyncRoute = [
         component: () => import('@/views/product/tradmark/index.vue'),
         name: 'Trademark',
         meta: {
-          title: '品牌管理',
+          title: 'Brand Mgr',
           icon: 'Shop',
           hidden: false,
         },
@@ -125,7 +125,7 @@ export const asyncRoute = [
         component: () => import('@/views/product/attr/index.vue'),
         name: 'Attr',
         meta: {
-          title: '属性管理',
+          title: 'Tag Mgr',
           icon: 'Notebook',
           hidden: false,
         },
@@ -135,7 +135,7 @@ export const asyncRoute = [
         component: () => import('@/views/product/spu/index.vue'),
         name: 'Spu',
         meta: {
-          title: 'SPU管理',
+          title: 'SPU Mgr',
           icon: 'Files',
           hidden: false,
         },
@@ -145,7 +145,7 @@ export const asyncRoute = [
         component: () => import('@/views/product/sku/index.vue'),
         name: 'Sku',
         meta: {
-          title: 'SKU管理',
+          title: 'SKU Mgr',
           icon: 'FolderOpened',
           hidden: false,
         },
